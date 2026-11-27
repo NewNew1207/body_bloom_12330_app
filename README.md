@@ -38,7 +38,10 @@ Een installeerbare web-app (PWA) die op iPhone en Android werkt, zonder app stor
 
 ## Toegang
 
-De app is enkel bedoeld voor Body•Bloom. Interesse in een demo? Neem contact op via Instagram of WhatsApp.
+De app is enkel bedoeld voor Body•Bloom. Deze app is ontstaan vanuit mijn passie voor beweging, welzijn en digitale creativiteit.
+Ik ontwikkelde ze ter ondersteuning van mijn kleinschalige Body•Bloom-vrijetijdsactiviteit.
+
+De toegang is persoonlijk. Wie nieuwsgierig is naar de werking van de app, mag mij gerust contacteren voor een demo.
 
 ---
 
