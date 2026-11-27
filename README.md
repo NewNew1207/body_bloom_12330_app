@@ -14,15 +14,15 @@ De persoonlijke begeleiding vindt slechts enkele keren per week plaats. De vraag
 
 ## Het antwoord
 
-Een app die aanvoelt als een verlengstuk van de coaching zelf. Ieder krijgt een programma dat bij haar past, opgebouwd door de coach, en ziet elke dag waar ze staat en wat haar te doen staat.
+Een app die aanvoelt als een verlengstuk van de coaching zelf. Iedereen krijgt een programma dat bij haar past, opgebouwd door de coach, en ziet elke dag waar ze staat en wat haar te doen staat.
 
 ## Wat de app doet
 
 - **Programma op maat.** Geen one-size-fits-all. Het ritme en de opbouw worden afgestemd op de persoon in kwestie.
-- **Begeleiding tijdens de sessie.** Men wordt stap voor stap door elke training geleid.
+- **Begeleiding tijdens de sessie.** De app begeleidt je stap voor stap door elke training.
 - **Voortgang die motiveert.** Elke sessie brengt haar een stukje dichter bij de top van de Mount Everest.
 - **Veilig opbouwen.** Aandacht voor rustdagen, stretching en een geleidelijke opbouw.
-- **Privé.** Persoonlijke toegang per individu. Gegevens blijven op het eigen toestel.
+- **Privé.** Persoonlijke toegang voor iedere gebruiker. Gegevens blijven op het eigen toestel.
 
 ## Mijn rol
 
