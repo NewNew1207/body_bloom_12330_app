@@ -10,7 +10,7 @@ Een persoonlijke trainingsapp van Body•Bloom.
 
 Veel vrouwen beginnen vol goede moed aan een wandelprogramma op de loopband. Na twee weken haken ze af. Niet uit luiheid, maar omdat een standaardschema niet past bij hun leven, hun conditie of hun week.
 
-Een coach ziet haar klant maar een paar keer per week. De vraag was: hoe blijft die begeleiding voelbaar op de dagen daartussen?
+De persoonlijke begeleiding vindt slechts enkele keren per week plaats. De vraag was: hoe blijft die begeleiding voelbaar op de dagen daartussen?
 
 ## Het antwoord
 
